@@ -1,8 +1,14 @@
 "use client";
 // beui.dev/components/motion/text-animation
 
-import { motion, type Transition, useInView, useReducedMotion } from "motion/react";
+import {
+  motion,
+  type Transition,
+  useInView,
+  useReducedMotion,
+} from "motion/react";
 import { useRef, type ElementType, type ReactNode } from "react";
+
 import { EASE_OUT } from "@/lib/ease";
 import { cn } from "@/lib/utils";
 
@@ -71,7 +77,9 @@ export function TextReveal({
   const lineCounts = new Map<string, number>();
 
   return (
-    <Comp ref={ref} className={cn("block", className)}>
+    <Comp
+      ref={ref}
+      className={cn("block", className)}>
       {lines.map((line) => {
         const lineCount = lineCounts.get(line) ?? 0;
         lineCounts.set(line, lineCount + 1);
@@ -80,6 +88,7 @@ export function TextReveal({
 
         const renderUnit = (unit: string, extraClass?: string) => {
           const d = delay + unitIndex * stagger;
+          // eslint-disable-next-line react/immutability
           unitIndex += 1;
           const unitCount = unitCounts.get(unit) ?? 0;
           unitCounts.set(unit, unitCount + 1);
@@ -108,8 +117,10 @@ export function TextReveal({
               // `whitespace-pre` is load-bearing: a unit's trailing space is
               // inside an inline-block and would otherwise collapse to zero
               // width, running every word together.
-              className={cn("inline-block whitespace-pre will-change-transform", extraClass)}
-            >
+              className={cn(
+                "inline-block whitespace-pre will-change-transform",
+                extraClass
+              )}>
               {unit}
             </motion.span>
           );
@@ -119,21 +130,23 @@ export function TextReveal({
         const groupCounts = new Map<string, number>();
 
         return (
-          <span key={lineKey} className="block">
+          <span
+            key={lineKey}
+            className="block">
             {groups.map((group) => {
               const whole = group.text + group.trailing;
               // Characters animate one at a time, but each word (plus the
               // space that follows it) sits in its own inline-block so a long
               // line wraps between words instead of mid-word.
-              if (split !== "char") return renderUnit(whole, wordClassName?.[group.text]);
+              if (split !== "char")
+                return renderUnit(whole, wordClassName?.[group.text]);
 
               const groupCount = groupCounts.get(whole) ?? 0;
               groupCounts.set(whole, groupCount + 1);
               return (
                 <span
                   key={`${whole}-${groupCount}`}
-                  className="inline-block whitespace-pre"
-                >
+                  className="inline-block whitespace-pre">
                   {Array.from(whole).map((char) => renderUnit(char))}
                 </span>
               );
