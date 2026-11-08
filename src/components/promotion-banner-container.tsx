@@ -2,6 +2,8 @@ import { cn } from "cn";
 
 import PromotionBannerLeft from "@/components/promotion-banner-left";
 
+import PromotionBannerRight from "./promotion-banner-right";
+
 export default function PromotionBannerContainer({
   className,
 }: {
@@ -15,6 +17,7 @@ export default function PromotionBannerContainer({
         className
       )}>
       <PromotionBannerLeft />
+      <PromotionBannerRight />
     </section>
   );
 }
