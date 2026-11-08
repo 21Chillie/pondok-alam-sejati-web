@@ -12,7 +12,7 @@ export default function HomeLayout({
           <Navbar />
         </header>
 
-        <main className="flex-1 max-2xl:px-4">{children}</main>
+        <main className="flex-1 max-2xl:px-4 my-12">{children}</main>
 
         <footer>Landing Footer</footer>
       </div>
