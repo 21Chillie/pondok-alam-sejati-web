@@ -4,8 +4,10 @@ import PromotionBannerContainer from "@/components/promotion-banner-container";
 export default function Homepage() {
   return (
     <>
-      <HeroContainer />
-      <PromotionBannerContainer className="my-12" />
+      <div className="flex flex-1 flex-col justify-center">
+        <HeroContainer />
+        <PromotionBannerContainer className="my-12" />
+      </div>
     </>
   );
 }
