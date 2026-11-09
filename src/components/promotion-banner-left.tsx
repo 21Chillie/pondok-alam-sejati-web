@@ -62,10 +62,10 @@ export default function PromotionBannerLeft() {
           className={buttonVariants({
             variant: "default",
             size: "lg",
-            className: "py-6 px-4",
+            className: "py-6 px-4 group",
           })}>
-          Cek harga kamar
-          <ArrowRight className="size-4" />
+          <span className="">Cek harga kamar</span>
+          <ArrowRight className="size-4 transition-transform group-hover:rotate-45" />
         </Link>
       </div>
     </div>
