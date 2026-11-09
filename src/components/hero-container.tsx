@@ -1,12 +1,14 @@
+import { cn } from "cn";
+
 import HeroEyebrow from "@/components/hero-eyebrow";
 import { TextReveal } from "@/components/motion/text-reveal";
 
-export default function HeroContainer() {
+export default function HeroContainer({ className }: { className?: string }) {
   return (
     <section
       id="hero"
       aria-label="hero title"
-      className="mt-12 flex flex-col items-center gap-4">
+      className={cn("flex flex-col items-center gap-4", className)}>
       <div>
         <HeroEyebrow />
       </div>
