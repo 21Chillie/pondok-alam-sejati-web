@@ -1,3 +1,4 @@
+import Footer from "@/components/footer";
 import Navbar from "@/components/navigation/navbar";
 
 export default function HomeLayout({
@@ -12,9 +13,13 @@ export default function HomeLayout({
           <Navbar />
         </header>
 
-        <main className="flex-1 max-2xl:px-4 my-12">{children}</main>
+        <main className="flex flex-1 flex-col py-12 max-2xl:px-4">
+          {children}
+        </main>
 
-        <footer>Landing Footer</footer>
+        <footer className="px-4">
+          <Footer className="border-t border-border py-6" />
+        </footer>
       </div>
     </div>
   );
