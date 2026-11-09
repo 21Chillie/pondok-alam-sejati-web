@@ -1,8 +1,6 @@
 import { cn } from "cn";
 
-import PromotionBannerLeft from "@/components/promotion-banner-left";
-
-import PromotionBannerRight from "./promotion-banner-right";
+import PromotionBannerCard from "@/components/promotion-banner-card";
 
 export default function PromotionBannerContainer({
   className,
@@ -10,14 +8,8 @@ export default function PromotionBannerContainer({
   className?: string;
 }) {
   return (
-    <section
-      id="promotion-banner"
-      className={cn(
-        "grid grid-cols-1 border border-border md:grid-cols-2",
-        className
-      )}>
-      <PromotionBannerLeft />
-      <PromotionBannerRight />
+    <section className={cn(className)}>
+      <PromotionBannerCard />
     </section>
   );
 }
