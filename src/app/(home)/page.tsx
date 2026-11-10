@@ -1,3 +1,4 @@
+import AboutContainer from "@/components/about-container";
 import HeroContainer from "@/components/hero-container";
 import PromotionBannerContainer from "@/components/promotion-banner-container";
 
@@ -8,6 +9,8 @@ export default function Homepage() {
         <HeroContainer />
         <PromotionBannerContainer className="my-12" />
       </div>
+
+      <AboutContainer />
     </>
   );
 }
