@@ -22,7 +22,7 @@ export default function About({ className }: { className?: string }) {
 
         <p className="text-sm leading-relaxed text-pretty text-muted-foreground md:text-base">
           Ingin melihat bagian dalam kamar Hubungi kami untuk meminta foto
-          terbaru autau mengatur kunjungan langsung.
+          terbaru atau mengatur kunjungan langsung.
         </p>
       </div>
 
