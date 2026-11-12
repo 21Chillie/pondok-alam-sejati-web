@@ -1,3 +1,4 @@
+import { SiWhatsapp } from "@icons-pack/react-simple-icons";
 import {
   AirVent,
   Archive,
@@ -8,7 +9,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
-import Leaf from "@/components/leaf";
+import Leaf from "@/components/reusable/leaf";
 import { buttonVariants } from "@/components/ui/button";
 
 const amenities = [
@@ -58,13 +59,18 @@ export default function PromotionBannerLeft() {
 
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <Link
-          href="#harga"
+          href="https://wa.me/6287862438067"
+          target="_blank"
+          rel="noopener"
           className={buttonVariants({
             variant: "default",
             size: "lg",
-            className: "py-6 px-4 group",
+            className: "py-6 px-4 group space-x-4",
           })}>
-          <span className="">Cek harga kamar</span>
+          <div className="flex items-center gap-2">
+            <SiWhatsapp className="size-4" />
+            <span>0878 6243 8067</span>
+          </div>
           <ArrowRight className="size-4 transition-transform group-hover:rotate-45" />
         </Link>
       </div>
