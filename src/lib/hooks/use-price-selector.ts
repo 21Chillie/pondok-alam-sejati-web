@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { PricePeriod } from "@/types/global.type";
+import { PricePeriod, RoomPackages } from "@/types/global.type";
 
 export function usePriceSelector() {
   const [pricePeriod, setPricePeriod] = useState<PricePeriod>("year");
@@ -9,5 +9,33 @@ export function usePriceSelector() {
     setPricePeriod(value);
   };
 
-  return { pricePeriod, changePricePeriod };
+  const roomPackages: RoomPackages[] = [
+    {
+      roomType: "minimal",
+      description:
+        "Pilihan ekonomis dengan kamar kosong yang dapat anda lengkapi sendiri sesuai kebutuhan.",
+      monthlyPackageAvailable: false,
+      priceMonthly: 0,
+      priceYearly: 5000000,
+      facilities: ["bathroom", "wifi"],
+    },
+    {
+      roomType: "standar",
+      description: "Pilihan sederhana untuk kebutuhan sehari-hari.",
+      monthlyPackageAvailable: true,
+      priceMonthly: 750000,
+      priceYearly: 6500000,
+      facilities: ["bedroom", "shelf", "fan", "bathroom", "wifi"],
+    },
+    {
+      roomType: "nyaman",
+      description: "Istirahat lebih sejuk setelah hari yang panjang.",
+      monthlyPackageAvailable: true,
+      priceMonthly: 1100000,
+      priceYearly: 8000000,
+      facilities: ["bedroom", "shelf", "ac", "bathroom", "wifi"],
+    },
+  ];
+
+  return { pricePeriod, changePricePeriod, roomPackages };
 }
