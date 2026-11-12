@@ -3,3 +3,5 @@ export type ImageId =
   | "teras-kanan"
   | "teras-tengah"
   | "tampilan-depan";
+
+export type PricePeriod = "year" | "month";
