@@ -1,16 +1,18 @@
-import AboutContainer from "@/components/about-container";
 import HeroContainer from "@/components/hero-container";
+import PreviewContainer from "@/components/preview-container";
+import PricingContainer from "@/components/pricing-container";
 import PromotionBannerContainer from "@/components/promotion-banner-container";
 
 export default function Homepage() {
   return (
     <>
-      <div className="flex flex-1 flex-col justify-center">
+      <div className="mb-12 flex flex-1 flex-col justify-center">
         <HeroContainer />
-        <PromotionBannerContainer className="my-12" />
+        <PromotionBannerContainer className="mt-12" />
       </div>
 
-      <AboutContainer />
+      <PricingContainer className="border-t border-border py-12" />
+      <PreviewContainer className="border-t border-border pt-12" />
     </>
   );
 }
