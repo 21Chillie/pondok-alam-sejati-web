@@ -28,7 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         dmSans.variable,
         playfairDisplay.variable
       )}>
-      <body className="min-h-full flex flex-col bg-background">{children}</body>
+      <body className="flex min-h-full flex-col bg-background">{children}</body>
     </html>
   );
 }
