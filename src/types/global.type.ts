@@ -18,6 +18,7 @@ export type BedroomFacilities =
 
 export type RoomPackages = {
   roomType: BedroomType;
+  roomClassType: string;
   description: string;
   monthlyPackageAvailable: boolean;
   priceMonthly: number;

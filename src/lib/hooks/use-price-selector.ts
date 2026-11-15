@@ -11,16 +11,17 @@ export function usePriceSelector() {
 
   const roomPackages: RoomPackages[] = [
     {
-      roomType: "minimal",
-      description:
-        "Pilihan ekonomis dengan kamar kosong yang dapat anda lengkapi sendiri sesuai kebutuhan.",
-      monthlyPackageAvailable: false,
-      priceMonthly: 0,
-      priceYearly: 5000000,
-      facilities: ["bathroom", "wifi"],
+      roomType: "nyaman",
+      roomClassType: "A",
+      description: "Istirahat lebih sejuk setelah hari yang panjang.",
+      monthlyPackageAvailable: true,
+      priceMonthly: 1100000,
+      priceYearly: 8000000,
+      facilities: ["bedroom", "shelf", "ac", "bathroom", "wifi"],
     },
     {
       roomType: "standar",
+      roomClassType: "B",
       description: "Pilihan sederhana untuk kebutuhan sehari-hari.",
       monthlyPackageAvailable: true,
       priceMonthly: 750000,
@@ -28,12 +29,14 @@ export function usePriceSelector() {
       facilities: ["bedroom", "shelf", "fan", "bathroom", "wifi"],
     },
     {
-      roomType: "nyaman",
-      description: "Istirahat lebih sejuk setelah hari yang panjang.",
-      monthlyPackageAvailable: true,
-      priceMonthly: 1100000,
-      priceYearly: 8000000,
-      facilities: ["bedroom", "shelf", "ac", "bathroom", "wifi"],
+      roomType: "minimal",
+      roomClassType: "C",
+      description:
+        "Pilihan ekonomis dengan kamar kosong yang dapat anda lengkapi sendiri sesuai kebutuhan.",
+      monthlyPackageAvailable: false,
+      priceMonthly: 0,
+      priceYearly: 5000000,
+      facilities: ["bathroom", "wifi"],
     },
   ];
 
