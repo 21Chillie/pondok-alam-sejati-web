@@ -1,14 +1,21 @@
+"use client";
+
 import { cn } from "cn";
 
+import { usePriceSelector } from "@/lib/hooks/use-price-selector";
+
 import { Tabs, TabsList, TabsTrigger } from "./motion/tabs";
+import PricingCard from "./pricing-card";
 
 export default function PricingContainer({
   className,
 }: {
   className?: string;
 }) {
+  const { changePricePeriod, roomPackages, pricePeriod } = usePriceSelector();
+
   return (
-    <section className={cn("", className)}>
+    <section className={cn("space-y-6", className)}>
       <header className="flex flex-wrap items-end justify-between gap-12 max-md:gap-8">
         <div>
           <p className="mb-4 text-xs text-primary uppercase">
@@ -30,11 +37,15 @@ export default function PricingContainer({
             variant="pill">
             <TabsList className="rounded-none border border-border bg-secondary">
               <TabsTrigger
+                type="button"
+                onClick={() => changePricePeriod("month")}
                 value="monthly"
                 className="cursor-pointer rounded-none">
                 Bulanan
               </TabsTrigger>
               <TabsTrigger
+                type="button"
+                onClick={() => changePricePeriod("year")}
                 value="yearly"
                 className="cursor-pointer rounded-none">
                 Tahunan
@@ -43,6 +54,21 @@ export default function PricingContainer({
           </Tabs>
         </div>
       </header>
+
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {roomPackages.map((p) => {
+          if (!p.monthlyPackageAvailable && pricePeriod === "month")
+            return null;
+
+          return (
+            <PricingCard
+              key={p.roomType}
+              pricePeriod={pricePeriod}
+              {...p}
+            />
+          );
+        })}
+      </div>
     </section>
   );
 }
