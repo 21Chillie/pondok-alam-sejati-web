@@ -49,7 +49,7 @@ export default function PricingCard({
     <Card
       className={cn(
         roomType === "nyaman" && "bg-success text-white",
-        "relative ring-border",
+        "relative flex flex-col ring-border",
         className
       )}>
       <CardHeader className="space-y-4">
@@ -79,7 +79,7 @@ export default function PricingCard({
         </div>
       </CardHeader>
 
-      <CardContent className="pt-6">
+      <CardContent className="flex-1 pt-6">
         <div className={cn("border-b pb-6")}>
           <h3 className={cn("mb-3 text-xl font-semibold")}>
             {formatPrice(pricePeriod === "month" ? priceMonthly : priceYearly)}
