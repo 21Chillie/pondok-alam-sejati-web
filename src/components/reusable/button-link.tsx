@@ -14,6 +14,8 @@ export default function ButtonLink({
   return (
     <Link
       href={buttonLink}
+      target="_blank"
+      rel="noopener"
       className={cn(
         className,
         "group flex w-fit flex-col gap-3 text-foreground"
