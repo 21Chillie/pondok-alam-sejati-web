@@ -1,6 +1,6 @@
 import { cn } from "cn";
-import { ArrowRight } from "lucide-react";
-import Link from "next/link";
+
+import ButtonLink from "@/components/reusable/button-link";
 
 export default function PreviewDescription({
   className,
@@ -31,15 +31,10 @@ export default function PreviewDescription({
       </div>
 
       <div>
-        <Link
-          href="#"
-          className="group flex w-fit flex-col gap-3 text-foreground">
-          <div className="flex items-center gap-4 transition-colors group-hover:text-accent">
-            <span>Jadwalkan kunjungan</span>
-            <ArrowRight className="size-4 transition-transform group-hover:-rotate-45" />
-          </div>
-          <div className="w-[20%] border-t border-accent transition-all group-hover:w-full"></div>
-        </Link>
+        <ButtonLink
+          buttonLink={"#"}
+          buttonText={"Jadwalkan kunjungan"}
+        />
       </div>
     </div>
   );
