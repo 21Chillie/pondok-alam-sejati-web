@@ -16,6 +16,7 @@ import {
   CardHeader,
   CardTitle,
 } from "./ui/card";
+import { getLinkPackages } from "@/lib/package-link";
 
 const FACILITIES = {
   bedroom: { icon: Bed, label: "Tempat Tidur" },
@@ -141,7 +142,7 @@ export default function PricingCard({
           className={
             "w-full border border-border bg-secondary py-2 text-center text-primary transition-colors hover:bg-accent hover:text-white"
           }
-          href={"/"}
+          href={getLinkPackages({ pricePeriod, roomType })}
           target="_blank"
           rel="noopener">
           <span>Tanyakan kamar ini</span>
