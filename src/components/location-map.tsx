@@ -10,10 +10,10 @@ export default function LocationMap({ className }: { className?: string }) {
     <aside
       className={cn(
         className,
-        "min-w-0 border border-[#e3dacb] bg-[#f2ede4] p-3 sm:p-4"
+        "min-w-0 border border-border bg-card p-3 sm:p-4"
       )}
       aria-labelledby="location-heading">
-      <div className="relative h-[260px] w-full max-w-full overflow-hidden bg-accent/30 sm:h-[320px] lg:h-[360px] xl:h-[400px]">
+      <div className="relative h-65 w-full max-w-full overflow-hidden bg-accent/30 sm:h-80 lg:h-90 xl:h-100">
         <iframe
           src={googleMapsEmbedUrl}
           title="Lokasi Pondok Alam Sejati di Google Maps"
@@ -25,15 +25,15 @@ export default function LocationMap({ className }: { className?: string }) {
       </div>
       <div className="flex flex-col justify-between gap-4 px-1 pt-4 sm:flex-row sm:items-end sm:px-2 sm:pt-5">
         <div>
-          <p className="text-[9px] font-semibold tracking-[1.7px] text-[#8c7c69]">
+          <p className="text-[9px] font-semibold tracking-[1.7px] text-muted-foreground">
             LOKASI KOST
           </p>
           <h3
             id="location-heading"
-            className="mt-1.5 font-serif text-xl font-normal text-[#503e2f] sm:text-2xl">
+            className="mt-1.5 font-serif text-xl font-normal text-primary sm:text-2xl">
             Pondok Alam Sejati
           </h3>
-          <p className="mt-1 text-[11px] leading-relaxed text-[#928573]">
+          <p className="mt-1 text-[11px] leading-relaxed text-muted-foreground">
             Buka pin untuk melihat alamat dan petunjuk arah.
           </p>
         </div>
