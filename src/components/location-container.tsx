@@ -31,7 +31,9 @@ export default function LocationContainer({
 
         <div className="my-8">
           <ButtonLink
-            buttonLink={"#"}
+            buttonLink={
+              "https://wa.me/6287862438067?text=Halo,+saya+ingin+menanyakan+informasi+mengenai+ketersediaan+kamar+di+Pondok+Alam+Sejati.+Apakah+saat+ini+tersedia+kamar+yang+dapat+disewa?+Terima+kasih."
+            }
             buttonText={"Hubungi via Whatsapp"}
           />
         </div>
