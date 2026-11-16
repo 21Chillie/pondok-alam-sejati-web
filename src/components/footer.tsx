@@ -3,11 +3,7 @@ import Link from "next/link";
 
 export default function Footer({ className }: { className?: string }) {
   return (
-    <div
-      className={cn(
-        "flex flex-wrap justify-between gap-3 bg-secondary text-secondary-foreground",
-        className
-      )}>
+    <div className={cn("flex flex-wrap justify-between gap-3", className)}>
       <p className="text-[11px] sm:text-xs">
         © 2026 Pondok Alam Sejati. Design with love by{" "}
         <Link
