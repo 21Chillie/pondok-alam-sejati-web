@@ -17,8 +17,8 @@ export default function HomeLayout({
           {children}
         </main>
 
-        <footer className="px-4">
-          <Footer className="border-t border-border py-6" />
+        <footer className="">
+          <Footer className="border-t border-border py-6 px-4" />
         </footer>
       </div>
     </div>
