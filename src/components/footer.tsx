@@ -5,7 +5,7 @@ export default function Footer({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "flex flex-wrap justify-between gap-3 text-accent/85",
+        "flex flex-wrap justify-between gap-3 bg-secondary text-secondary-foreground",
         className
       )}>
       <p className="text-[11px] sm:text-xs">
