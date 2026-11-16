@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 
 import "./globals.css";
+import { Toaster } from "@/components/ui/toast";
 import { cn } from "@/lib/utils";
 
 const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-sans" });
@@ -28,7 +29,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         dmSans.variable,
         playfairDisplay.variable
       )}>
-      <body className="flex min-h-full flex-col bg-background">{children}</body>
+      <body className="flex min-h-full flex-col bg-background">
+        <Toaster />
+        {children}
+      </body>
     </html>
   );
 }
