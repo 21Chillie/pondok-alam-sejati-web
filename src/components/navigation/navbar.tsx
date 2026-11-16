@@ -1,6 +1,7 @@
-import { ArrowRight } from "lucide-react";
+// import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
+import ButtonToast from "@/components/reusable/button-toast";
 import Leaf from "@/components/reusable/leaf";
 
 export default function Navbar() {
@@ -17,14 +18,21 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <Link
+        {/* TODO: Placeholder link for now */}
+        <ButtonToast
+          buttonTitleMessage="Belum Tersedia"
+          buttonMessage="Fitur ini sedang dalam tahap pengembangan."
+          buttonText="Login admin"
+        />
+
+        {/*<Link
           className="group flex items-center gap-3 transition-colors hover:text-accent"
           href="https://wa.me/6287862438067?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20kamar%20Pondok%20Alam%20Sejati."
           target="_blank"
           rel="noopener">
           <span className="text-sm sm:text-base">Mari terhubung</span>
           <ArrowRight className="size-4 transition-transform group-hover:-rotate-45" />
-        </Link>
+        </Link>*/}
       </div>
     </nav>
   );
