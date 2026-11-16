@@ -32,7 +32,9 @@ export default function PreviewDescription({
 
       <div>
         <ButtonLink
-          buttonLink={"#"}
+          buttonLink={
+            "https://wa.me/6287862438067?text=Halo,+saya+ingin+mendapatkan+informasi+mengenai+foto+terbaru+kamar+serta+lingkungan+Pondok+Alam+Sejati.+Terima+kasih."
+          }
           buttonText={"Jadwalkan kunjungan"}
         />
       </div>
