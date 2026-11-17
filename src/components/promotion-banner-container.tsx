@@ -16,7 +16,7 @@ export default function PromotionBannerContainer({
           RUANG UNTUK BERISTIRAHAT. TEMPAT UNTUK BERTUMBUH.
         </p>
 
-        <div className="flex items-center gap-1">
+        <div className="flex shrink-0 items-center gap-1">
           <div className="size-1 rounded-full bg-success"></div>
           <p className="text-xs text-muted-foreground">Tersedia untuk disewa</p>
         </div>
